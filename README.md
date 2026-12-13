@@ -1,4 +1,4 @@
-**It's a vibe-coded project and probably riddled with bugs. Don't @ me!**
+**It's a vibe-coded project and probably riddled with bugs. Don't @ me!** Also check out the legacy branch if this does not work.
 
 Add your API-enabled instance in Settings (or the + button in the top bar). Connection info/credentials are only saved in local storage in your web browser — you can also choose to keep the password session-only.
 
