@@ -1,4 +1,4 @@
-**Started as a vibe-coded project and probably riddled with bugs. Don't @ me!** — it has since been rewritten from scratch (still zero dependencies, no build step), with the MediaMTX API surface updated through **v1.21** and the worst bugs and security issues fixed.
+**It's a vibe-coded project and probably riddled with bugs. Don't @ me!**
 
 Add your API-enabled instance in Settings (or the + button in the top bar). Connection info/credentials are only saved in local storage in your web browser — you can also choose to keep the password session-only.
 
